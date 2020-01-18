@@ -1,1 +1,1 @@
-Welcome to the ml_train wiki!
+* Нам нужны сети, которые делают Detection а не Prediction.
