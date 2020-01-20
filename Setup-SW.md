@@ -38,3 +38,11 @@ python -c 'import tensorflow as tf; print(tf.__version__)'
 ```
 
 Установка с поддержкой GPU (может быть без GPU и не надо было ставить вовсе...):
+```
+pip3 install tensorflow-gpu
+```
+
+Результат:
+```
+Successfully installed tensorflow-gpu-1.14.0
+```
