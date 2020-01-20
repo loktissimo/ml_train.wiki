@@ -1,1 +1,1 @@
-* Нам нужны сети, которые делают Detection а не Prediction.
+* нужны сети, которые делают Detection а не Prediction.
