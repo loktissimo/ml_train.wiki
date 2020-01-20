@@ -50,10 +50,10 @@ Successfully installed tensorflow-gpu-1.14.0
 Проверка окружения в python3 >>>:
 ```
 import tensorflow as tf
-print(tf.__version__)
+print("Tensorflow version: " + tf.__version__)
 
 import tensorflow.keras as keras
-print(keras.__version__)
+print("Keras version: " + keras.__version__)
 
 # GPU test
 tf.test.gpu_device_name()
