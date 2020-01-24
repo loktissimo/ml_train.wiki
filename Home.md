@@ -1,1 +1,1 @@
-* нужны сети, которые делают Detection а не Prediction.
+* https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects - советы по обучению (Dataset, настройки)
